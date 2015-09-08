@@ -1,0 +1,17 @@
+Welcome to the quicklisp-project-submission wiki!
+
+List of ideas currently I have, or someone mentioned:
+
++ Refactoring based on declarative rule handling. Extensive interface is of high priority
++ build reports #2
++ from https://github.com/quicklisp/quicklisp-projects/issues/980 :
+  + Q25 Missing description.
+  + Q12 License seems unusual, if that was intentional set try :unusual-licence t.
+  + C73 Cool, this system is already in quicklisp.
+  + S12 Check if similar tools already exist.
+  + S17 Consider building the package on mulitple implementations.
+  + C08 Readme.org seems very short.
+  +  Writing the submission note and opening the email can be it’s own function. That needs the URL for the repo, but heuristically discovering the URL for the repo can build out over time.
++ naming (xach)
++ Several comments suggested that they are "reluctant to encourage submiting a new project immediately after it was first deposited in a public repo. A bit of time to let things settle and test it seems like good practice worth encouraging." So, some sort of "this project is personally used for a while" detection might be possible.
++ Other VC such as hg and cvs.
