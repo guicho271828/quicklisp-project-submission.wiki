@@ -12,6 +12,6 @@ List of ideas currently I have, or someone mentioned:
   + S17 Consider building the package on mulitple implementations.
   + C08 Readme.org seems very short.
   +  Writing the submission note and opening the email can be it’s own function. That needs the URL for the repo, but heuristically discovering the URL for the repo can build out over time.
-+ naming (xach)
++ renaming (xach)
 + Several comments suggested that they are "reluctant to encourage submiting a new project immediately after it was first deposited in a public repo. A bit of time to let things settle and test it seems like good practice worth encouraging." So, some sort of "this project is personally used for a while" detection might be possible.
 + Other VC such as hg and cvs.
