@@ -2,7 +2,7 @@ Welcome to the quicklisp-project-submission wiki!
 
 List of ideas currently I have, or someone mentioned:
 
-+ Refactoring based on declarative rule handling. Extensive interface is of high priority
++ Refactoring based on declarative rule handling. Extensive interface is of high priority. Use https://github.com/guicho271828/lisp-namespace
 + build reports #2
 + from https://github.com/quicklisp/quicklisp-projects/issues/980 :
   + Q25 Missing description.
